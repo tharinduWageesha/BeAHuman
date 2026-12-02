@@ -1,0 +1,229 @@
+{
+  "brand": {
+    "name": "BeAHuman",
+    "tagline": "Make Your Words Feel Human",
+    "description": "Detect AI-generated text, humanize your writing, and work with documents in your own language. Free, simple, and accessible to everyone."
+  },
+  "nav": {
+    "home": "Home",
+    "detector": "AI Detector",
+    "humanizer": "Humanizer",
+    "howItWorks": "How It Works",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "faq": "FAQ",
+    "language": "Language",
+    "themeLight": "Light Mode",
+    "themeDark": "Dark Mode"
+  },
+  "hero": {
+    "title": "Make Your Words Feel Human",
+    "subtitle": "Detect AI-generated text and transform your writing into clear, natural, human-sounding content.",
+    "badge": "100% Free • No Account Required • Document Privacy Assured",
+    "btnCheckAi": "Check AI Likelihood",
+    "btnHumanize": "Humanize Text",
+    "privacyNotice": "Free to use. No account required. Your documents stay private."
+  },
+  "modes": {
+    "detector": "AI Detector",
+    "humanizer": "Humanizer",
+    "checkAndHumanize": "Check & Humanize"
+  },
+  "workspace": {
+    "inputPlaceholder": "Paste your text here or upload a document (PDF, Word DOCX, TXT)...",
+    "outputPlaceholder": "Your humanized text will appear here. You can directly edit the result before downloading.",
+    "originalLabel": "Original Text",
+    "humanizedLabel": "Humanized Result",
+    "paste": "Paste",
+    "clear": "Clear",
+    "sample": "Sample Text",
+    "copy": "Copy Text",
+    "copied": "Copied to clipboard!",
+    "words": "words",
+    "characters": "characters",
+    "humanizeAgain": "Humanize Again",
+    "undo": "Undo",
+    "btnAnalyze": "Check AI",
+    "btnHumanize": "Humanize Text",
+    "btnAnalyzeAndHumanize": "Check & Humanize",
+    "processing": "Processing text...",
+    "downloadTitle": "Download Your Document",
+    "viewSplit": "Side-by-Side Split",
+    "readingTime": "Reading Time",
+    "readability": "Readability",
+    "sentences": "sentences",
+    "uniqueWords": "Unique Words",
+    "historyTitle": "Session History",
+    "historyEmpty": "No recent humanized items in this session.",
+    "historyRestore": "Restore",
+    "historyClear": "Clear History",
+    "quickTone": "Quick Tone",
+    "exportModalTitle": "Export Document",
+    "docTitleLabel": "Document Title",
+    "exportNow": "Download File",
+    "shortcutsHint": "Press Ctrl+Enter to Run",
+    "goalLabel": "Writing Goal",
+    "goals": {
+      "academic": "Academic Essay",
+      "professional": "Professional",
+      "blog": "Web & Blog",
+      "creative": "Creative Story",
+      "simple": "Clear & Simple"
+    },
+    "benchmark": {
+      "title": "AI Signal Reduction Benchmark",
+      "subtitle": "Direct before-and-after authorship verification comparison",
+      "reduced": "AI Signal Drop",
+      "before": "1. Original (Before)",
+      "after": "2. Humanized (After)"
+    },
+    "includeAuditHeader": "Include Authorship & Verification Certificate Header",
+    "includeAuditHeaderDesc": "Appends an official authorship audit summary with timestamp, reading ease, and AI reduction metrics.",
+    "shortcutsTitle": "Shortcuts",
+    "shortcuts": {
+      "runAction": "Execute Active Action (Check / Humanize)",
+      "switchDetector": "Switch to AI Detector Mode",
+      "switchHumanizer": "Switch to Humanizer Mode",
+      "switchBoth": "Switch to Check & Humanize Mode",
+      "copyResult": "Copy Humanized Output to Clipboard",
+      "closeModals": "Close Any Open Modal or Drawer"
+    }
+  },
+  "humanizerSettings": {
+    "title": "Humanization Settings",
+    "level": "Humanization Level",
+    "style": "Writing Style",
+    "engine": "Humanization Engine",
+    "engineOffline": "Smart Restructuring (Offline Pro)",
+    "engineNeural": "Neural AI (Gemini / Groq / OpenAI)",
+    "engineSettings": "AI Provider Settings",
+    "viewResult": "Result View",
+    "viewDiff": "Highlight Changes (Diff)",
+    "diffNotice": "Visual comparison: green highlights new phrasing and vocabulary improvements; red indicates removed clichés and repetitive markers.",
+    "levels": {
+      "light": "Light",
+      "lightDesc": "Minor wording improvements, preserve original structure",
+      "standard": "Standard",
+      "standardDesc": "Improve sentence flow, reduce repetitive patterns",
+      "advanced": "Advanced",
+      "advancedDesc": "Rewrite awkward expressions, enhance natural cadence"
+    },
+    "styles": {
+      "academic": "Academic",
+      "professional": "Professional",
+      "conversational": "Conversational",
+      "simple": "Simple English",
+      "formal": "Formal",
+      "creative": "Creative"
+    }
+  },
+  "detector": {
+    "title": "AI Detection Analysis",
+    "aiLikelihood": "Likely AI",
+    "humanLikelihood": "Likely Human",
+    "classification": "Classification",
+    "confidence": "Confidence Level",
+    "method": "Detection Method",
+    "explanation": "Pattern Analysis Explanation",
+    "disclaimerTitle": "Important Notice",
+    "disclaimer": "AI detection is an estimate, not proof of authorship. Human-written text may be incorrectly flagged as AI-generated, and AI-generated text may be classified as human-written.",
+    "sentenceBreakdown": "Sentence-by-Sentence Forensic Analysis",
+    "classes": {
+      "likelyAi": "Likely AI",
+      "likelyHuman": "Likely Human",
+      "uncertain": "Uncertain / Mixed"
+    },
+    "confidences": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "metrics": {
+      "title": "Linguistic Metrics",
+      "avgLength": "Avg Sentence Length",
+      "variation": "Sentence Variation (CV)",
+      "burstiness": "Burstiness Score",
+      "vocabulary": "Vocabulary Diversity",
+      "markerCount": "Repetitive AI Markers"
+    }
+  },
+  "upload": {
+    "title": "Upload Document",
+    "dragDrop": "Drag & drop your file here, or click to browse",
+    "supportedFormats": "Supports PDF, Microsoft Word (.docx), and TXT up to 10 MB",
+    "processing": "Extracting text...",
+    "scannedPdf": "This PDF appears to contain scanned pages. OCR is not currently supported.",
+    "fileSizeExceeded": "File exceeds the 10 MB limit.",
+    "invalidType": "Invalid file format. Please upload PDF, DOCX, or TXT.",
+    "remove": "Remove",
+    "pageCount": "pages"
+  },
+  "download": {
+    "title": "Export Document",
+    "pdf": "Download PDF",
+    "docx": "Download Word (DOCX)",
+    "txt": "Download TXT",
+    "downloading": "Generating document...",
+    "success": "Download ready!"
+  },
+  "howItWorks": {
+    "title": "How BeAHuman Works",
+    "subtitle": "Transparent, pattern-based linguistic analysis and respectful text humanization.",
+    "step1Title": "1. Multi-Format Ingestion",
+    "step1Desc": "Upload PDF, Microsoft Word (DOCX), or plain text files in English, Sinhala, or Tamil. Our server extracts text cleanly while preserving document paragraphs.",
+    "step2Title": "2. Linguistic Pattern Analysis",
+    "step2Desc": "Our heuristic detector measures sentence length variation, burstiness, vocabulary richness, and structural rhythm to estimate whether writing exhibits AI uniformity or natural human diversity.",
+    "step3Title": "3. Humanization & Polishing",
+    "step3Desc": "We refine robotic transitions, eliminate machine clichés, and diversify sentence structures while strictly preserving all facts, dates, names, citations, and meaning.",
+    "step4Title": "4. Unicode-True Document Export",
+    "step4Desc": "Export your polished writing to PDF, DOCX, or TXT with high fidelity, ensuring complex Sinhala and Tamil characters render flawlessly without broken glyphs."
+  },
+  "about": {
+    "title": "About BeAHuman",
+    "subtitle": "Bridging language barriers and empowering human expression in the era of generative AI.",
+    "missionTitle": "Our Mission",
+    "missionDesc": "BeAHuman was created to make AI text detection and writing enhancement free, accessible, and equal for everyone. Unlike conventional tools that prioritize only English, BeAHuman was engineered from the ground up to provide first-class support for Sinhala, Tamil, and English.",
+    "privacyPledgeTitle": "Privacy-First Architecture",
+    "privacyPledgeDesc": "We believe your writing belongs to you. BeAHuman requires no account registration, stores no uploaded documents permanently, and does not use your documents to train machine learning models.",
+    "ethicalTitle": "Honest & Ethical AI",
+    "ethicalDesc": "We do not claim that humanized text 'bypasses' detectors with 100% certainty. AI detection is a probabilistic estimate. Our goal is to improve readability, clarity, and authentic human cadence."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "subtitle": "Your documents remain your private property. Here is exactly how we handle your data.",
+    "section1Title": "No Accounts or Sign-Ups",
+    "section1Desc": "You can use all features of BeAHuman without ever providing an email address, name, or payment details.",
+    "section2Title": "Temporary Document Processing",
+    "section2Desc": "Uploaded PDF, DOCX, and TXT files are processed in-memory. They are never permanently stored on our servers and are immediately deleted after text extraction.",
+    "section3Title": "No Model Training",
+    "section3Desc": "Your texts, documents, and inputs are never used to train, tune, or evaluate any artificial intelligence models.",
+    "section4Title": "Secure Data In Transit",
+    "section4Desc": "All communications between your browser and our backend use HTTPS encryption."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about BeAHuman text analysis and humanization.",
+    "q1": "Is BeAHuman completely free to use?",
+    "a1": "Yes! BeAHuman is 100% free, requires no subscription, and has no hidden fees or token limits for standard usage.",
+    "q2": "Do I need to create an account?",
+    "a2": "No. You can start analyzing text, uploading documents, and downloading results immediately without signing up.",
+    "q3": "How accurate is the AI detection score?",
+    "a3": "AI detection is a heuristic estimate based on writing-pattern analysis (sentence length variance, vocabulary diversity, and structural rhythm). It is an indicator, not definitive proof of authorship. We clearly identify an 'Uncertain' range for borderline texts.",
+    "q4": "Will humanized text bypass all AI detectors?",
+    "a4": "We make no false promises of bypassing detectors. Our humanizer is designed to eliminate robotic clichés, improve readability, and restore natural sentence flow. The goal is higher writing quality, not deceptive evasion.",
+    "q5": "Does BeAHuman support Sinhala and Tamil documents?",
+    "a5": "Yes! Sinhala (සිංහල) and Tamil (தமிழ்) are first-class citizens in BeAHuman. You can upload documents, check patterns, humanize, and export PDF and Word files with full Unicode text shaping.",
+    "q6": "What file formats can I upload and download?",
+    "a6": "You can upload PDF, Microsoft Word (.docx), and plain text (.txt) files up to 10 MB. You can export results to PDF, DOCX, or TXT.",
+    "q7": "Can BeAHuman process scanned PDFs?",
+    "a7": "If a PDF consists solely of scanned images with no selectable text, our system will notify you that OCR is not currently supported. Digital PDFs with selectable text are fully supported.",
+    "q8": "Are my uploaded documents stored on your server?",
+    "a8": "No. Files are processed in memory and deleted immediately after extraction. We do not maintain a permanent document repository.",
+    "q9": "How does the AI humanizer differ from basic mode?",
+    "a9": "Basic mode performs deterministic grammar, flow, and cliché polishing without external services. If an external AI endpoint (such as an LLM) is configured via environment variables, the application leverages it for deeper contextual rewrites."
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Free Multilingual AI Detector & Humanizer for English, Sinhala, and Tamil."
+  }
+}
